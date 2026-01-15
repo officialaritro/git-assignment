@@ -1,3 +1,4 @@
 Name : Aritro
 City : Asansol
 Country : India
+Skills : Python, Django, Git, SQL
